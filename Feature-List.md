@@ -6,9 +6,12 @@
 + User can sign in, sign out, log out
 + Users can use a demo login to try the site
 
-### 3. 
+### 3. Direct Messaging
 
+### 4. Group Messaging
 
+### 5. Search 
 
+### 6. Channels
 
 ### 7. Production README (1/13/2023, 0.5 days)
