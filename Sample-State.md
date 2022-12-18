@@ -1,4 +1,4 @@
-{ 
+
 entities: {
 
   direct_messages: {
@@ -41,5 +41,3 @@ entities: {
   session: { currentUserId: 25 }  
 }
 
-
-}
