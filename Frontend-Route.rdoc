@@ -1,7 +1,5 @@
 * / 
-   
-***
-1.splash
+   1.splash
 
 * /login
     1.SessionForm
@@ -16,5 +14,5 @@
       1.channelMessages
       2.MessageForm
 
-*/directMessage
+* /directMessage
       1: directMessageForm
