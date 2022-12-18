@@ -5,7 +5,7 @@
 [Test App Live]()
 
 * [Feature List](Feature-list)
-* Schema
+* [Schema](schema)
 * Sample State
 * Frontend Routes
 * Backend Routes
