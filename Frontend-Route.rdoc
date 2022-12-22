@@ -5,14 +5,18 @@
     1.SessionForm
 
 * /SignUp
-    1.SessionForm
+    1.userForm
 
 * /channel
     1. channelForm
 
-* /channel/:channelId
+* /channel/:channelId/message
       1.channelMessages
       2.MessageForm
 
 * /directMessage
       1: directMessageForm
+
+* /directMessage/:messageId
+      1: message
+
