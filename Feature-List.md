@@ -22,7 +22,7 @@
     + User cannot be added to group message after it has been created
 
 
-### 5. live chat 
+### 5. Workplace and live chat 
 
     + Multiple users can interact and send messages in real time
     + Messages will show without refreshing
