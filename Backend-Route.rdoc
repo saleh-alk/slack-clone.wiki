@@ -16,7 +16,7 @@
     GET /api/channel/:channelId - view a specific channel
     DELETE /api/channel - delete a channel from workspace if admin
 
-* messages
+* channel
 
     GET /api/messages/channel/:channelId - show a list of messages
     POST /api/message/channel/:channelId - creates a message in a channel
@@ -25,6 +25,6 @@
 
 * direct messages
 
-    GET /api/directMessage/user/:userId - show a list of messages between a user
-    POST /api/directMessage/user/:userId - creates a message with a user
-    DELETE /api/directMessage/:messageId/user/:userId - delete a message in a chat.
+    GET /api//messages/directMessage/user/:userId - show a list of messages between a user
+    POST /api/messages/directMessage/user/:userId - creates a message with a user
+    DELETE /api/messages/directMessage/:messageId/user/:userId - delete a message in a chat.
