@@ -71,7 +71,6 @@
 |name| string| not null
 |url| string|not null
 |admin_id| references|not null
-|workplace_id|references| not null
 |created_at | datetime| not null
 |updated_at| datetime| notnull
 
@@ -79,7 +78,7 @@
 ## Associations
 
 * belongs to an admin
-* belongs to workplace
+
 * has many channel
 * has many messages
 * has many users
