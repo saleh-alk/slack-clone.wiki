@@ -54,7 +54,8 @@
 |body| text| not null|
 |sender_id| references| not null
 |message|
-|type_id| references| not null
+|message_type_id| references| not null
+|message_type| string| not null
 |created_at | datetime| not null
 |updated_at| datetime| notnull
 
@@ -88,7 +89,8 @@
 | column name| datatypes|details| 
 |------------|------------|---|
 |id|bigint| not null, primary key|
-|type_id|references| not null
+|type_id|references| not 
+|type|string| not null
 |channel_id|references| not null
 |created_at | datetime| not null
 |updated_at| datetime| not null
