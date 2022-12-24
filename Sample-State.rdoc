@@ -1,51 +1,80 @@
 {
   entities: {
-    direct_messages: {
-      1: {
-        id: 1
-      },
-      2: {
-        id: 2
-      },
-      3: {
-        id: 3
-      }
-    },
     users: {
-      10: {
+      5: {
         id: 5,
         username: "kevindurant",
         email: "kd@yahoo.com"
       },
-      9: {
+      8: {
         id: 8,
         username: "neymar7",
         email: "neymar@gmail.com
       }
     },
+    subscriptions: {
+      1: {
+        id: 1,
+        type_id: 4,
+        type: channel
+      },
+      2: {
+        id: 2,
+        type_id: 3,
+        type: workplace
+      },
+      3: {
+        id: 3,
+        type_id: 4,
+        type: directMessage
+      },
+    },
+
     channels: {
         1: {
            id: 1, 
-           type: "sports",
+           name: "sports",
            description: "sports convo",
            private: false
            admin_id: 8
         }
+        2: {
+           id: 2, 
+           name: "swimming",
+           description: "swimming topics",
+           private: true
+           admin_id: 6
+        }
     }
     messages: {
           3: {
-           id: 2, 
-           body: "fifa championship",
-           channel_id: 4,
-           sender_id: 2,
-           parent_message_id: 6
+           id: 3, 
+           body: "messi won!!",
+           message_type_id: 4,
+           message_type: channel
         }
+          4: {
+           id: 4, 
+           body: "Ronaldo is the goat!!",
+           message_type_id: 2,
+           message_type: direct_message
+        }
+   workspaces: {
+      1: {
+        id: 1,
+        name: 'App Academy',
+        url: 'AppAcademy.fakeslack.com',
+        admin_id: 2,
+      }
    }
+
    
   },
   ui: {
     loading: true/false,
-    modal: true/false
+    modal: true/false,
+    modal: createChannel,
+    modal: createWorkplace
   },
   errors: {
     login: ["Incorrect username/password combination"],
