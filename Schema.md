@@ -84,13 +84,13 @@
 * has many users
 * has many workplace subscription
 
-# Subscription
+# Workplace Subscription
 | column name| datatypes|details| 
 |------------|------------|---|
 |id|bigint| not null, primary key|
-|type_id|references| not 
+|workplace_id|references| not null
 |type|string| not null
-|channel_id|references| not null
+|user_id|references| not null
 |created_at | datetime| not null
 |updated_at| datetime| not null
 
