@@ -6,14 +6,13 @@
 + User can sign in, sign out, log out
 + Users can use a demo login to try the site
 
-### 3. Direct Messaging
-    + User can browse list of all other users
+### 3. Subscribe to a Workplace
+    + User can browse to different Workplaces
     + User can send a message to another user
-    + User can receive a message from another user 
-    + User can edit or delete messages they sent
-    + User cannot edit or delete messages another user sent
-    + User can upload file or image in a message
-    + User will have nav on the left to see chats
+    + Users will be able to join a new workplace as a guest.
+  
+    
+    
 
 
 ### 4. Group Messaging
